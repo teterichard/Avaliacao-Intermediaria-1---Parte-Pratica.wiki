@@ -35,16 +35,17 @@ Persistência: altera o estado vacinado para true.
 
 
 ## Papel:
-### João (criança): é o protagonista que será mordido e irá gerar conscientização sobre a vacinação contra a raiva
-### Lucas (criança): amigo que acaba assustando João com a situação, porém o acompanha no hospital
-Cachorro: morder João
-### Enfermeira: orienta e conscientiza João, além de vaciná-lo
-### Veterinária: futuramente irá vacinar o cachorro
-### Lobisomem: representa o medo imaginário de João, consequência da sua falta de prevenção
+- João (criança): é o protagonista que será mordido e irá gerar conscientização sobre a vacinação contra a raiva
+- Lucas (criança): amigo que acaba assustando João com a situação, porém o acompanha no hospital
+- Cachorro: morder João
+- Enfermeira: orienta e conscientiza João, além de vaciná-lo
+- Veterinária: futuramente irá vacinar o cachorro
+- Lobisomem: representa o medo imaginário de João, consequência da sua falta de prevenção
+
 ## Relacionamentos:
-### Herança: Criança, Enfermeira e Veterinária de Pessoa
-### Dependência: Vacina depende da Enfermeira e Veterinária para ser aplicada
-### Associação: Enfermeira aplica Vacina em Pessoa assim como uma Veterinária  aplica Vacina em um Animal
+- Herança: Criança, Enfermeira e Veterinária de Pessoa
+- Dependência: Vacina depende da Enfermeira e Veterinária para ser aplicada
+- Associação: Enfermeira aplica Vacina em Pessoa assim como uma Veterinária  aplica Vacina em um Animal
 
 
 ## Aplicação dos Conceitos de OO:
