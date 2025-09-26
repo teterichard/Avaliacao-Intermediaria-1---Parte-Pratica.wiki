@@ -1,5 +1,5 @@
 
-#                                                      PROJETO REDE MAIS SOCIAL
+#                                                      AVALIAÇÃO INTERMEDIÁRIA 1 - PARTE PRÁTICA
 
 
                              FACULDADE DE COMPUTAÇÃO E INFORMÁTICA - UNIVERSIDADE PRESBITERIANA MACKENZIE
