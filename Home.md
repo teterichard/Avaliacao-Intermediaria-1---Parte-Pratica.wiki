@@ -20,8 +20,14 @@
 
 
       CONTRIBUIÇÃO INDIVIDUAL DE CADA MEMBRO
-         - Desenvolvimento de telas fluxo principal do cenário 1: Maria Teresa Richard Dias
-         - Desenvolvimento de telas fluxo alternativo do cenário 1: Carolyne Gomes Silva
+         - Criação da história para a animação: Carolyne Gomes Silva e Maria Teresa Richard Dias
+         - Desenvolvimento da Storyboard (feito no canva): Carolyne Gomes Silva
+         - Desenvolvimento da Alice: Carolyne Gomes Silva e Maria Teresa Richard Dias
+         - Criação de página Planejamento da Implementação da Animação: Maria Teresa Richard Dias
+         - Criação de página Alice: Carolyne Gomes Silva
+         - Criação de página Vídeo: Maria Teresa Richard Dias
+         - Criação de página Home: Maria Teresa Richard Dias
+
 
 
       LINK CANVA
