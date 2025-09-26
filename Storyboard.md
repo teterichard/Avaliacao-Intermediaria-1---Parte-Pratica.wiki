@@ -6,4 +6,4 @@
 <img width="760" height="430" alt="image" src="https://github.com/user-attachments/assets/68b87d55-60c2-4eda-bff7-d1b7fd6f263c" />
 <img width="760" height="430" alt="image" src="https://github.com/user-attachments/assets/d9dc3fb8-6e32-41d2-b1bc-d7c5c9efbded" />
 <img width="760" height="430" alt="image" src="https://github.com/user-attachments/assets/37dcc5f5-13a6-483d-a754-fb479882f2b3" />
-<img width="1920" height="1080" alt="Storyboard - João Lobisomem" src="https://github.com/user-attachments/assets/b3859765-c2dc-4cc6-a7a2-d49a0531a5bc" />
+<img width="760" height="430" alt="Storyboard - João Lobisomem" src="https://github.com/user-attachments/assets/b3859765-c2dc-4cc6-a7a2-d49a0531a5bc" />
