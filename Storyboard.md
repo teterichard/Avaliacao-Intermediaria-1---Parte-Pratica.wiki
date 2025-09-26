@@ -1,5 +1,5 @@
 ## Resumo da História
-João, uma criança mordida por um cachorro, teme virar um lobisomem. Orientado por uma enfermeira, ele descobre que a vacinação contra a raiva é a verdadeira forma de proteção. Após ser vacinado, João supera o medo e volta a brincar em segurança com seus amigos e o cachorro saudável.
+João, uma criança mordida por um cachorro, teme virar um lobisomem. Orientado por uma enfermeira, ele descobre que a vacinação contra a raiva é a verdadeira forma de proteção. Após ser vacinado, João supera o medo e volta a brincar em segurança com seus amigos e o cachorro.
 
 ### Moral:
 A vacinação traz prevenção, segurança e qualidade de vida.
