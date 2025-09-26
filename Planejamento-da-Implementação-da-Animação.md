@@ -7,7 +7,7 @@
 ## Classes principais:
 
 ### Pessoa (classe base)
-Atributos: nome, idade, vacinado (0,1:boolean)
+Atributos: nome, idade, vacinado (0,1:boolean), sexo
 Métodos: falar(), andar(), receberVacina(), aplicarVacina()
 Encapsulamento: atributos privados acessados por getters/setters
 
