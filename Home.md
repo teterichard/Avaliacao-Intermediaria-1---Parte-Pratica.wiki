@@ -30,7 +30,6 @@
 
 
 
-      LINK CANVA
 [Storyboard (Canva)](https://www.canva.com/design/DAGzv0c2mug/tDZiPw4n32MqYWdoSvegHA/view?utm_content=DAGzv0c2mug&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h3a024d848e)
 
 ***
