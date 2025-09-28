@@ -24,7 +24,7 @@
          - Desenvolvimento da Storyboard (feito no canva): Carolyne Gomes Silva
          - Desenvolvimento da Alice: Carolyne Gomes Silva e Maria Teresa Richard Dias
          - Criação de página Planejamento da Implementação da Animação: Maria Teresa Richard Dias
-         - Criação de página Vídeo: Maria Teresa Richard Dias
+         - Criação de página Vídeo: Carolyne Gomes Silva
          - Criação de página Home: Maria Teresa Richard Dias
 
 
